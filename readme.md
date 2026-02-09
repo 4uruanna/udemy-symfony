@@ -1,25 +1,9 @@
 # Udemy Symfony
 
-## MacOS Installation
-
-1. Install composer
-
-```shell
-brew install composer
-```
-
-2. Install symfony-cli
-
-```shell
-brew install symfony-cli
-```
-
-3. Checks requirements
-
-```shell
-symfony check:requirements
-```
+- [Section 1: Introduction](./section1.md)
+- [Section 2: Les fondations pour comprendre](./section2.md)
 
 ## Resources
 
 - [Official Symfony Documentation](https://symfony.com/doc)
+- [Official Twig Documentation](https://twig.symfony.com/doc/3.x/)
